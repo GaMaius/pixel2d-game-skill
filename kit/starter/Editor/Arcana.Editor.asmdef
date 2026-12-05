@@ -1,0 +1,11 @@
+{
+  "name": "Arcana.Editor",
+  "rootNamespace": "Arcana.EditorTools",
+  "references": [
+    "Arcana.Game"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": true
+}
